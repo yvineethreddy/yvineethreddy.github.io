@@ -1,41 +1,49 @@
-# Vineeth Reddy Yadanaparthi
+<p align="center"><a href="https://yvineethreddy.github.io/"><img src="https://raw.githubusercontent.com/yvineethreddy/yvineethreddy.github.io/main/public/profile-banner.svg" alt="Vineeth Reddy — Java and Spring Boot Engineer" width="100%"></a></p>
 
-Java Full Stack Developer | Spring Boot | Microservices | React | Cloud
+<div align="center">
 
-I build and support enterprise applications, with most of my experience around Java, Spring Boot, REST APIs, databases, and asynchronous processing. I also work across frontend development and cloud-based delivery.
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-d4fa58?style=for-the-badge&logo=vercel&logoColor=101210)](https://yvineethreddy.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-202820?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vineeth-reddy-y)
+[![Resume](https://img.shields.io/badge/RÉSUMÉ-202820?style=for-the-badge&logo=readthedocs&logoColor=d4fa58)](https://yvineethreddy.github.io/vineeth_resume.pdf)
 
-### What I work with
+</div>
 
-**Backend**
-- Java, Spring Boot, Spring Batch
-- REST APIs and microservices
-- Gradle, Maven
+## 01 / Engineer profile
 
-**Frontend**
-- React, JavaScript, HTML, CSS
+<img align="right" src="https://raw.githubusercontent.com/yvineethreddy/yvineethreddy.github.io/main/public/vineeth-profile.png" width="135" alt="Vineeth Reddy Yadanaparthi">
 
-**Data and messaging**
-- PostgreSQL, AlloyDB
-- Google Cloud Pub/Sub, Google Cloud Storage
+I am a Java full-stack developer and Consultant at KPMG with 5+ years of software development experience. I work on enterprise APIs, asynchronous processing, relational databases and cloud-based application delivery.
 
-**Cloud and delivery**
-- Google Cloud Platform, GKE
-- Azure Pipelines, GitHub Actions
-- Docker, Kubernetes
-- Red Hat Web Console for container and log inspection
+**Focus:** Java · Spring Boot · Microservices · REST APIs · React
 
-**Additional experience**
-- AWS, OIDC and SSO
+**Domains:** Healthcare pricing · Enterprise banking · Full-stack applications
 
-### Experience
+## 02 / Career log
 
-- Consultant — KPMG
-- Associate Consultant — Infosys
-- Java Full Stack Developer — DBQ Technologies
+| Organisation | Role | Period |
+| :--- | :--- | :--- |
+| **KPMG** | Consultant | Apr 2026 – Present |
+| **Infosys** | Associate Consultant | Aug 2024 – Mar 2026 |
+| **DBQ Technologies** | Java Full Stack Developer | Oct 2021 – Jul 2024 |
 
-My work has included healthcare and enterprise application development, pricing and batch-processing workflows, banking integrations, and trading-related applications.
+## 03 / Engineering toolkit
 
-### Find me
+| Layer | Technologies |
+| :--- | :--- |
+| Backend | Java 17 · Spring Boot · Spring Batch · REST APIs · Microservices |
+| Frontend | React · JavaScript · HTML · CSS |
+| Data & messaging | PostgreSQL · AlloyDB · Google Cloud Pub/Sub |
+| Cloud & delivery | GCP · Azure · AWS · Docker · Kubernetes · GKE |
+| Integration & CI/CD | OIDC · SSO · Azure Pipelines · GitHub Actions |
 
-- Portfolio: [yvineethreddy.github.io](https://yvineethreddy.github.io/)
-- LinkedIn: [vineeth-reddy-y](https://linkedin.com/in/vineeth-reddy-y)
+## 04 / Selected work
+
+- **Enterprise pricing platform** — APIs, batch workflows, asynchronous processing and database query analysis.
+- **Enterprise banking applications** — Java services, containerised delivery, CI/CD and application troubleshooting.
+- **Full-stack applications** — Java and React features, authentication and cloud integrations.
+
+Client-owned source code is not published. Explore representative work and conceptual technology maps in my [portfolio](https://yvineethreddy.github.io/#projects).
+
+---
+
+<p align="center"><b>Engineering what works.</b><br><a href="https://yvineethreddy.github.io/">Explore the portfolio ↗</a> · <a href="https://linkedin.com/in/vineeth-reddy-y">Connect on LinkedIn ↗</a></p>
