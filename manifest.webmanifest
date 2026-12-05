@@ -3,9 +3,13 @@
   "short_name": "Vineeth",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#08102a",
-  "theme_color": "#7C3AED",
+  "background_color": "#f5f3ee",
+  "theme_color": "#f5f3ee",
   "icons": [
-    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
   ]
 }
