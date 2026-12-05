@@ -2,9 +2,9 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-d4fa58?style=for-the-badge&logo=vercel&logoColor=101210)](https://yvineethreddy.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-202820?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vineeth-reddy-y)
-[![Resume](https://img.shields.io/badge/RÉSUMÉ-202820?style=for-the-badge&logo=readthedocs&logoColor=d4fa58)](https://yvineethreddy.github.io/vineeth_resume.pdf)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-244fbd?style=for-the-badge&logo=vercel&logoColor=white)](https://yvineethreddy.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-122442?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vineeth-reddy-y)
+[![Resume](https://img.shields.io/badge/RÉSUMÉ-122442?style=for-the-badge&logo=readthedocs&logoColor=b9cbff)](https://yvineethreddy.github.io/vineeth_resume.pdf)
 
 </div>
 
@@ -32,7 +32,8 @@ I am a Java full-stack developer and Consultant at KPMG with 5+ years of softwar
 | :--- | :--- |
 | Backend | Java 17 · Spring Boot · Spring Batch · REST APIs · Microservices |
 | Frontend | React · JavaScript · HTML · CSS |
-| Data & messaging | PostgreSQL · AlloyDB · Google Cloud Pub/Sub |
+| Databases | PostgreSQL · AlloyDB |
+| Messaging & event streaming | Apache Kafka · RabbitMQ · Google Cloud Pub/Sub |
 | Cloud & delivery | GCP · Azure · AWS · Docker · Kubernetes · GKE |
 | Integration & CI/CD | OIDC · SSO · Azure Pipelines · GitHub Actions |
 
@@ -46,4 +47,4 @@ Client-owned source code is not published. Explore representative work and conce
 
 ---
 
-<p align="center"><b>Engineering what works.</b><br><a href="https://yvineethreddy.github.io/">Explore the portfolio ↗</a> · <a href="https://linkedin.com/in/vineeth-reddy-y">Connect on LinkedIn ↗</a></p>
+<p align="center"><b>Building systems. Connecting ideas.</b><br><a href="https://yvineethreddy.github.io/">Explore the portfolio ↗</a> · <a href="https://linkedin.com/in/vineeth-reddy-y">Connect on LinkedIn ↗</a></p>

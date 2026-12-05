@@ -114,7 +114,7 @@ export interface SkillCategory {
   icon: string
   skills: {
     name: string
-    level: 'Expert' | 'Advanced' | 'Intermediate' | 'Beginner'
+    level?: 'Expert' | 'Advanced' | 'Intermediate' | 'Beginner'
     description: string
   }[]
 }
@@ -144,12 +144,21 @@ export const skillsData: SkillCategory[] = [
     ]
   },
   {
-    name: 'Databases and Messaging',
+    name: 'Databases',
     color: 'from-green-500 to-emerald-500',
     icon: '🗄️',
     skills: [
       { name: 'PostgreSQL / AlloyDB', level: 'Intermediate', description: 'Relational data, SQL, and query analysis' },
+    ]
+  },
+  {
+    name: 'Messaging & Event Streaming',
+    color: 'from-indigo-500 to-blue-500',
+    icon: '↗',
+    skills: [
       { name: 'Google Cloud Pub/Sub', level: 'Intermediate', description: 'Asynchronous messaging and event-driven workflows' },
+      { name: 'Apache Kafka', description: 'Distributed event streaming, topics, partitions, and consumer groups' },
+      { name: 'RabbitMQ', description: 'Message queues, exchanges, routing, and asynchronous communication' },
     ]
   },
   {
@@ -186,6 +195,8 @@ export const coreStack = [
   'PostgreSQL',
   'AlloyDB',
   'Google Cloud Pub/Sub',
+  'Apache Kafka',
+  'RabbitMQ',
   'GKE',
   'Docker',
   'Kubernetes',
