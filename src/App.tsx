@@ -39,6 +39,8 @@ export default function App() {
   const [active,setActive] = useState('#hero')
   const [project,setProject] = useState(0)
   const [skill,setSkill] = useState(0)
+  const [skillQuery,setSkillQuery] = useState('')
+  const visibleSkills = skillsData.flatMap((category,index)=>category.skills.map(item=>({...item,category:category.name,categoryIndex:index}))).filter(item=>(skill===-1||item.categoryIndex===skill)&&[item.name,item.description,item.category].join(' ').toLowerCase().includes(skillQuery.trim().toLowerCase()))
   const [palette,setPalette] = useState(false)
   const [query,setQuery] = useState('')
   const [copied,setCopied] = useState(false)
@@ -73,14 +75,14 @@ export default function App() {
       <section id="hero" className="hero">
         <div className="hero-copy">
           <div className="eyebrow hero-kicker"><i className="status-dot"/> SOFTWARE ENGINEER <span className="slash">·</span> INDIA</div>
-          <p className="hero-nameplate">Vineeth Reddy Yadanaparthi</p>
-          <h1>Building systems.<br/><em>Connecting ideas<span className="accent">.</span></em></h1>
+          <h1>Vineeth Reddy<br/><em>Yadanaparthi<span className="accent">.</span></em></h1>
+          <p className="hero-nameplate">Java Full Stack Developer <span>·</span> Consultant at KPMG</p>
           <p className="hero-lead">I build Java and Spring Boot services, enterprise APIs and full-stack applications. From asynchronous workflows to cloud delivery, I work where software meets real business needs.</p>
-          <div className="hero-actions"><a className="primary-action" href="#projects">Explore my work <span>↘</span></a><a className="secondary-action" href={resume} download="Vineeth_Reddy_Resume.pdf">Download résumé <span>↓</span></a></div>
+          <div className="hero-tech" aria-label="Core technologies">{['Java','Spring Boot','Microservices','React','Kafka','RabbitMQ'].map(t=><span key={t}>{t}</span>)}</div><div className="hero-actions"><a className="primary-action" href="#projects">Explore my work <span>↘</span></a><a className="secondary-action" href={resume} download="Vineeth_Reddy_Resume.pdf">Download résumé <span>↓</span></a></div>
           <div className="hero-social"><a href={github}>GitHub ↗</a><a href={linkedin}>LinkedIn ↗</a><a href={email}>Email ↗</a></div>
         </div>
         <div className="hero-visual">
-          <div className="portrait-frame"><div className="portrait-top"><span>THE ENGINEER</span><span>PROFILE / 01</span></div><div className="portrait-image"><img src="/vineeth-profile.png" alt="Vineeth Reddy Yadanaparthi" width="600" height="600" fetchPriority="high"/><div className="portrait-grid" aria-hidden="true"/><span className="portrait-cross" aria-hidden="true">+</span><span className="portrait-caption">Ideas into<br/>engineering.</span></div><div className="portrait-bottom"><div><small>BASED IN</small><strong>India</strong></div><div><small>CURRENT ROLE</small><strong>Consultant · KPMG</strong></div></div></div>
+          <div className="portrait-frame"><div className="portrait-top"><span>THE ENGINEER</span><span>PROFILE / 01</span></div><div className="portrait-image"><img src="/vineeth-profile.png" alt="Vineeth Reddy Yadanaparthi" width="600" height="600" fetchPriority="high"/><div className="portrait-grid" aria-hidden="true"/><span className="portrait-cross" aria-hidden="true">+</span><span className="portrait-caption">Backend &amp;<br/>full-stack engineering.</span></div><div className="portrait-bottom"><div><small>BASED IN</small><strong>India</strong></div><div><small>CURRENT ROLE</small><strong>Consultant · KPMG</strong></div></div></div>
           <div className="floating-label"><i className="status-dot"/> JAVA / SPRING BOOT</div>
         </div>
       </section>
@@ -100,7 +102,7 @@ export default function App() {
       </section>
       <section id="skills" className="section">
         <SectionTitle number="04" label="TOOLKIT" title="The engineering toolkit" description="Explore the technologies and practices behind my work."/>
-        <div className="skills-layout"><div className="skill-nav" aria-label="Skill categories">{skillsData.map((s,i)=><button key={s.name} aria-pressed={skill===i} className={skill===i?'selected':''} onClick={()=>setSkill(i)}><span>0{i+1}</span>{s.name}<span>→</span></button>)}</div><div className="skill-grid" aria-live="polite">{skillsData[skill].skills.map((s,i)=><article className="panel skill-card" key={s.name}><div className="card-index">/ {String(i+1).padStart(2,'0')}</div><h3>{s.name}</h3><p>{s.description}</p>{s.level && <span className="skill-label">{s.level}</span>}</article>)}</div></div>
+        <div className="skills-toolbar"><div className="skills-count"><strong>{visibleSkills.length}</strong> technologies <span>·</span> {skillsData.length} categories</div><label className="skill-search"><span aria-hidden="true">⌕</span><input value={skillQuery} onChange={e=>{setSkillQuery(e.target.value);setSkill(-1)}} placeholder="Find a technology..." aria-label="Search technologies"/>{skillQuery&&<button onClick={()=>setSkillQuery('')} aria-label="Clear search">×</button>}</label></div><div className="skills-layout"><div className="skill-nav" aria-label="Skill categories"><button aria-pressed={skill===-1} className={skill===-1?'selected':''} onClick={()=>setSkill(-1)}><span>00</span>All technologies<span>→</span></button>{skillsData.map((s,i)=><button key={s.name} aria-pressed={skill===i} className={skill===i?'selected':''} onClick={()=>setSkill(i)}><span>0{i+1}</span>{s.name}<span>→</span></button>)}</div><div className="skill-grid" aria-live="polite">{visibleSkills.map(s=><article className="panel skill-card" key={s.name}><div className="card-index">{s.category}</div><h3>{s.name}</h3><p>{s.description}</p>{s.level && <span className="skill-label">{s.level}</span>}</article>)}{visibleSkills.length===0&&<div className="panel empty-skills">No matching technologies. <button onClick={()=>{setSkill(-1);setSkillQuery('')}}>Clear filters</button></div>}</div></div>
       </section>
       <section id="resume" className="section resume-band"><div><div className="eyebrow"><span>05</span> / RÉSUMÉ</div><h2>All the details.<br/><em>One document.</em></h2><p>Experience, technical skills and professional background in a downloadable PDF.</p></div><div className="resume-actions"><a className="primary-action" href={resume} download="Vineeth_Reddy_Resume.pdf">Download PDF <span>↓</span></a><a className="secondary-action" href={resume} target="_blank" rel="noreferrer">Open résumé <span>↗</span></a></div></section>
       <section id="recruiter" className="section contact-section"><div className="eyebrow"><span>06</span> / CONTACT</div><h2>Let's build<br/><em>something <span className="accent">real.</span></em></h2><p>Connect with me about software engineering, Java development or enterprise application delivery.</p><div className="contact-links"><a href={email} className="primary-action">Send an email <span>↗</span></a><button className="secondary-action" onClick={copyEmail}>{copied?'Email copied ✓':'Copy email'} <span>▢</span></button><a className="secondary-action" href={linkedin}>LinkedIn <span>↗</span></a><a className="secondary-action" href={github}>GitHub <span>↗</span></a></div><span className="sr-only" role="status">{copied?'Email copied to clipboard':''}</span></section>
